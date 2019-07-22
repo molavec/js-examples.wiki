@@ -24,7 +24,7 @@ Desde el selector de opciones de Visual Studio (Cmd + Shift + P ) ingresar a:
       "*/"
       ],
     "description": "Comentario que explica detalles del script y como ejecutarlo."
-}
+  }
 }
 ```
 
