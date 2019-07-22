@@ -3,7 +3,7 @@ Es posible añadir un snippet en Visual Studio para facilitar el insertar texto 
 [Para saber más acerca de snippets definidos por el usuario en Visual Studio visita este enlace](https://code.visualstudio.com/docs/editor/userdefinedsnippets)
 
 Desde el selector de opciones de Visual Studio (Cmd + Shift + P ) ingresar a:
-**Preferences: Configure User Snippet** > **New Global Snippet File...*
+**Preferences: Configure User Snippet** > **New Global Snippet File...**
 
 ```json
 {
