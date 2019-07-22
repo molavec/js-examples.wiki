@@ -1,1 +1,1 @@
-Welcome to the js-examples wiki!
+En este wiki podrás encontrar procedimientos y explicación a las herramientas que son utilizadas en este proyecto.
