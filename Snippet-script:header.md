@@ -1,0 +1,30 @@
+Es posible añadir un snippet en Visual Studio para facilitar el insertar texto en el encabezado. 
+
+[Para saber más acerca de snippets definidos por el usuario en Visual Studio visita este enlace](https://code.visualstudio.com/docs/editor/userdefinedsnippets)
+
+Desde el selector de opciones de Visual Studio (Cmd + Shift + P ) ingresar a:
+**Preferences: Configure User Snippet** > **New Global Snippet File...*
+
+```Javascript
+{
+	"script header": {
+			"scope": "javascript,typescript,java",
+			"prefix": "script:header",
+			"body": [
+				"/**",
+				"* ${1: filename}: ${2: title}",
+				"*",
+				"* Description:",
+				"* ${3: description}",
+				"*",
+				"* How execute:",
+				"* $ node scope/${1: filename}.js",
+				"* $ node yarn:${1: filename}",
+				"*",
+				"*/"
+			],
+			"description": "Comentario que explica detalles del script y como ejecutarlo."
+		}
+}
+```
+
